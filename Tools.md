@@ -76,3 +76,4 @@ Some of the tools:
 - peas-offensive (https://github.com/snovvcrash/peas)
 - ruler (https://github.com/sensepost/ruler)
 - checksec.py (https://github.com/Wenzel/checksec.py)
+- cypheroth (https://github.com/seajaysec/cypheroth/)
