@@ -19,3 +19,5 @@ In addition to the many tools pre-installed and configured for some, you will fi
 - deepce (https://github.com/stealthcopter/deepce)
 - MailSniper (https://github.com/dafthack/MailSniper)
 - ysoserial.net (https://github.com/pwntester/ysoserial.net)
+- bitleaker (https://github.com/kkamagui/bitleaker)
+- napper (https://github.com/kkamagui/napper-for-tpm)
