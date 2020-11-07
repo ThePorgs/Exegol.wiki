@@ -77,3 +77,6 @@ Some of the tools:
 - ruler (https://github.com/sensepost/ruler)
 - checksec.py (https://github.com/Wenzel/checksec.py)
 - cypheroth (https://github.com/seajaysec/cypheroth/)
+- sherlock (https://github.com/sherlock-project/sherlock)
+- holehe (https://github.com/megadose/holehe)
+- windapsearch-go (https://github.com/ropnop/go-windapsearch)
