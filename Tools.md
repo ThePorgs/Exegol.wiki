@@ -80,3 +80,4 @@ Some of the tools:
 - sherlock (https://github.com/sherlock-project/sherlock)
 - holehe (https://github.com/megadose/holehe)
 - windapsearch-go (https://github.com/ropnop/go-windapsearch)
+- uberfile (https://github.com/ShutdownRepo/uberfile)
