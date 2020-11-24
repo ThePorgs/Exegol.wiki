@@ -82,3 +82,4 @@ Some of the tools:
 - holehe (https://github.com/megadose/holehe)
 - windapsearch-go (https://github.com/ropnop/go-windapsearch)
 - uberfile (https://github.com/ShutdownRepo/uberfile)
+- rbcd (https://github.com/NinjaStyle82/rbcd_permissions)
