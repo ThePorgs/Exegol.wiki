@@ -28,7 +28,7 @@ Some of the tools:
 - fuxploider (https://github.com/almandin/fuxploider)
 - CORScanner (https://github.com/chenjj/CORScanner)
 - Blazy (https://github.com/UltimateHackers/Blazy)
-- XSStrike (https://github.com/UltimateHackers/Blazy)
+- XSStrike (https://github.com/s0md3v/XSStrike)
 - Bolt (https://github.com/s0md3v/Bolt)
 - subjack (https://github.com/haccer/subjack)
 - assetfinder (https://github.com/tomnomnom/assetfinder)
